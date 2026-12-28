@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title">
+  <title id="title">spuffy_ free open source tools · spuffily made</title>
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="420" cy="-60" r="420">
+      <stop offset="0" stop-color="#1b1b29"/>
+      <stop offset="1" stop-color="#0b0b0f"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .wordmark { fill: #d8d8e0; }
+    .cell { fill: #2e2e3d; }
+    .core, .cursor { fill: #8bf5c4; }
+    .star { opacity: .35; }
+    text { font: 24px ui-monospace, "JetBrains Mono", "Fira Code", "Cascadia Code", Menlo, Consolas, monospace; fill: #a9a9b6; }
+    .dim { fill: #6b6b7a; }
+    @media (prefers-reduced-motion: no-preference) {
+      .cell { animation: orbit 3.2s calc(var(--i) * .4s) infinite; }
+      .core { animation: pulse 3.2s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .star { animation: twinkle 6s ease-in-out calc(var(--t) * -1) infinite; }
+      .reveal { animation: type 2.4s steps(38) .6s both; }
+      @keyframes orbit { 0%, 45%, 100% { fill: #2e2e3d; } 12% { fill: #56566e; } }
+      @keyframes pulse { 50% { fill: #c4ffe4; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes twinkle { 0%, 100% { opacity: .1; } 50% { opacity: .6; } }
+      @keyframes type { from { transform: translateX(-100%); } }
+    }
+  </style>
+
+  <rect x=".5" y=".5" width="839" height="299" rx="12" fill="url(#glow)" stroke="#1f1f29"/>
+
+  <g>
+    <rect class="star" x="70" y="14" width="12" height="12" fill="#8bf5c4" style="--t:4.0s"/>
+    <rect class="star" x="420" y="14" width="12" height="12" fill="#2e2e3d" style="--t:1.7s"/>
+    <rect class="star" x="14" y="154" width="12" height="12" fill="#2e2e3d" style="--t:0.3s"/>
+    <rect class="star" x="350" y="266" width="12" height="12" fill="#2e2e3d" style="--t:3.0s"/>
+    <rect class="star" x="14" y="140" width="12" height="12" fill="#2e2e3d" style="--t:4.1s"/>
+    <rect class="star" x="28" y="126" width="12" height="12" fill="#2e2e3d" style="--t:2.9s"/>
+    <rect class="star" x="686" y="42" width="12" height="12" fill="#8bf5c4" style="--t:1.6s"/>
+    <rect class="star" x="672" y="28" width="12" height="12" fill="#2e2e3d" style="--t:3.3s"/>
+    <rect class="star" x="322" y="14" width="12" height="12" fill="#2e2e3d" style="--t:3.5s"/>
+    <rect class="star" x="182" y="266" width="12" height="12" fill="#2e2e3d" style="--t:2.5s"/>
+    <rect class="star" x="154" y="266" width="12" height="12" fill="#2e2e3d" style="--t:0.5s"/>
+    <rect class="star" x="14" y="252" width="12" height="12" fill="#2e2e3d" style="--t:2.0s"/>
+    <rect class="star" x="28" y="28" width="12" height="12" fill="#8bf5c4" style="--t:4.3s"/>
+    <rect class="star" x="532" y="266" width="12" height="12" fill="#2e2e3d" style="--t:5.8s"/>
+    <rect class="star" x="364" y="28" width="12" height="12" fill="#2e2e3d" style="--t:0.5s"/>
+    <rect class="star" x="630" y="28" width="12" height="12" fill="#2e2e3d" style="--t:1.9s"/>
+    <rect class="star" x="798" y="266" width="12" height="12" fill="#2e2e3d" style="--t:4.3s"/>
+    <rect class="star" x="42" y="182" width="12" height="12" fill="#2e2e3d" style="--t:0.8s"/>
+    <rect class="star" x="490" y="14" width="12" height="12" fill="#8bf5c4" style="--t:6.0s"/>
+    <rect class="star" x="196" y="14" width="12" height="12" fill="#2e2e3d" style="--t:1.2s"/>
+    <rect class="star" x="14" y="84" width="12" height="12" fill="#2e2e3d" style="--t:4.0s"/>
+    <rect class="star" x="616" y="14" width="12" height="12" fill="#2e2e3d" style="--t:0.8s"/>
+    <rect class="star" x="196" y="42" width="12" height="12" fill="#2e2e3d" style="--t:0.3s"/>
+    <rect class="star" x="504" y="42" width="12" height="12" fill="#2e2e3d" style="--t:0.6s"/>
+    <rect class="star" x="168" y="28" width="12" height="12" fill="#8bf5c4" style="--t:1.5s"/>
+    <rect class="star" x="812" y="168" width="12" height="12" fill="#2e2e3d" style="--t:4.3s"/>
+    <rect class="star" x="42" y="84" width="12" height="12" fill="#2e2e3d" style="--t:5.8s"/>
+    <rect class="star" x="336" y="42" width="12" height="12" fill="#2e2e3d" style="--t:6.0s"/>
+    <rect class="star" x="28" y="140" width="12" height="12" fill="#2e2e3d" style="--t:2.6s"/>
+    <rect class="star" x="546" y="14" width="12" height="12" fill="#2e2e3d" style="--t:1.5s"/>
+    <rect class="star" x="644" y="14" width="12" height="12" fill="#8bf5c4" style="--t:3.1s"/>
+    <rect class="star" x="14" y="98" width="12" height="12" fill="#2e2e3d" style="--t:2.6s"/>
+    <rect class="star" x="798" y="42" width="12" height="12" fill="#2e2e3d" style="--t:3.2s"/>
+    <rect class="star" x="56" y="266" width="12" height="12" fill="#2e2e3d" style="--t:3.2s"/>
+  </g>
+
+  <g transform="translate(57 61) scale(5.8)">
+    <rect class="cell" x="2" y="2" width="5" height="5" style="--i:0"/>
+    <rect class="cell" x="9.5" y="2" width="5" height="5" style="--i:1"/>
+    <rect class="cell" x="17" y="2" width="5" height="5" style="--i:2"/>
+    <rect class="cell" x="2" y="9.5" width="5" height="5" style="--i:7"/>
+    <rect class="core" x="9.5" y="9.5" width="5" height="5"/>
+    <rect class="cell" x="17" y="9.5" width="5" height="5" style="--i:3"/>
+    <rect class="cell" x="2" y="17" width="5" height="5" style="--i:6"/>
+    <rect class="cell" x="9.5" y="17" width="5" height="5" style="--i:5"/>
+    <rect class="cell" x="17" y="17" width="5" height="5" style="--i:4"/>
+  </g>
+
+  <path class="wordmark" d="M287.6 102.3V117.8Q282.7 114.7 277.4 113.1Q272.1 111.4 266.8 111.4Q260.8 111.4 257.8 113.2Q254.8 114.9 254.8 118.3Q254.8 123.1 267.7 126.2L268.4 126.3L273.5 127.6Q283.2 129.9 287.7 135Q292.2 140.1 292.2 148.8Q292.2 159.3 285.3 164.5Q278.4 169.8 264.6 169.8Q258.5 169.8 252.1 168.7Q245.7 167.6 239.1 165.5V150Q245 153.3 251 155.1Q257.1 156.9 262.8 156.9Q269.1 156.9 272.3 155Q275.5 153.2 275.5 149.8Q275.5 146.4 273.2 144.6Q270.9 142.8 262.4 140.7L257.5 139.6Q247.3 137.3 242.7 132.4Q238 127.5 238 119.3Q238 109.5 245.1 104Q252.2 98.6 265 98.6Q270.8 98.6 276.5 99.5Q282.2 100.4 287.6 102.3ZM330 158.4V193.8H312.3V100.2H330V110.4Q332.8 104.5 337.3 101.5Q341.9 98.6 348 98.6Q359.6 98.6 366 107.9Q372.4 117.2 372.4 134.2Q372.4 151.3 365.9 160.6Q359.4 169.8 347.4 169.8Q341.9 169.8 337.6 166.9Q333.3 164.1 330 158.4ZM354.7 134Q354.7 124.2 351.4 118.7Q348.2 113.1 342.4 113.1Q336.7 113.1 333.3 118.7Q330 124.2 330 134Q330 143.8 333.3 149.4Q336.7 155 342.4 155Q348.2 155 351.4 149.4Q354.7 143.8 354.7 134ZM388.6 144.3V100.2H406.3V141.6Q406.3 148.9 408.4 152.1Q410.4 155.2 415.2 155.2Q420 155.2 422.7 151Q425.4 146.7 425.4 139.1V100.2H443.1V168H425.4V157.9Q423.5 163.6 419 166.7Q414.5 169.8 408.1 169.8Q398.4 169.8 393.5 163.3Q388.6 156.9 388.6 144.3ZM499.3 94.3V100.2H520.1V113.8H499.3V168H481.5V113.8H465.1V100.2H481.5V95.5Q481.5 83.2 486.6 78.5Q491.7 73.8 505.5 73.8H520.1V87.4H506.2Q502.2 87.4 500.8 88.9Q499.4 90.3 499.3 94.3ZM574.9 94.3V100.2H595.7V113.8H574.9V168H557.2V113.8H540.7V100.2H557.2V95.5Q557.2 83.2 562.3 78.5Q567.3 73.8 581.2 73.8H595.7V87.4H581.9Q577.9 87.4 576.5 88.9Q575 90.3 574.9 94.3ZM648.9 175.3Q645.3 184.9 640.3 189.3Q635.3 193.7 628.2 193.7H613.5V180.2H620.7Q626.2 180.2 628.7 178.3Q631.2 176.5 633.9 169.8L635.2 166.1L609.4 100.2H628L643.5 144.2L658.4 100.2H677Z"/>
+  <rect class="cursor" x="681.5" y="185.7" width="74.7" height="11.5"/>
+
+  <g>
+    <text class="dim" x="69" y="240" textLength="28.8">//</text>
+    <clipPath id="type"><rect class="reveal" x="113" y="216" width="547.2" height="36"/></clipPath>
+    <text x="113" y="240" textLength="547.2" clip-path="url(#type)">free open source tools · spuffily made</text>
+  </g>
+</svg>
